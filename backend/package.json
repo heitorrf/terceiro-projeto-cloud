@@ -1,0 +1,1 @@
+{"name":"produtos-backend","version":"1.0.0","private":true,"scripts":{"start":"node --env-file-if-exists=.env app.js"},"engines":{"node":">=22"},"dependencies":{"express":"^4.21.2","@supabase/supabase-js":"^2.49.4","cors":"^2.8.5","morgan":"^1.10.0"}}
